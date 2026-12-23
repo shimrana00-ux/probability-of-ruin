@@ -1,2 +1,7 @@
-# probability-of-ruin
-Probability of Ruin — Eleanor Ridge financial tool by Shimran Alam
+# Probability of Ruin
+
+Ruin odds from edge and sizing.
+
+Free quant tool from Eleanor Ridge. Education only, not financial advice.
+
+Built by Shimran Alam.
